@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 841.89 595.28">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #232754;
+        stroke-miterlimit: 10;
+        stroke-width: 5px;
+      }
+
+      .cls-2 {
+        fill: #232754;
+        font-family: Viga-Regular, Viga;
+        font-size: 130.75px;
+      }
+    </style>
+  </defs>
+  <text class="cls-2" transform="translate(209.61 353.26)"><tspan x="0" y="0">EDUGRAF</tspan></text>
+  <g>
+    <circle class="cls-1" cx="78.56" cy="353.26" r="20.56"/>
+    <path class="cls-1" d="m170.36,304.89v69.14h-23.01v-69.14c0-12.72-10.29-23.01-23.01-23.01s-23.01,10.29-23.01,23.01h-23.01c0-25.44,20.58-46.02,46.02-46.02s45.6,20.16,46.01,45.25c0,.25.01.51.01.77Z"/>
+    <path class="cls-1" d="m193.37,304.89v69.14h-23.01v-69.91h-.01c-.41-25.08-20.83-45.25-46.01-45.25s-46.02,20.58-46.02,46.02h-23.01c0-38.15,30.87-69.03,69.03-69.03s68.61,30.46,69.02,68.26c0,.25,0,.51,0,.77Z"/>
+  </g>
+</svg>
